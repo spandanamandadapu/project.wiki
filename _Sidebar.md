@@ -1,1 +1,0 @@
-/home/yos/Desktop/Document on his-pharmacy multiple payments.doc
